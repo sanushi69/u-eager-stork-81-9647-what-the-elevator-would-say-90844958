@@ -1,0 +1,47 @@
+{
+  "pairwise": {
+    "A": {
+      "wins": 7,
+      "beats": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "B": {
+      "wins": 8,
+      "beats": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "C": {
+      "wins": 5,
+      "beats": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  },
+  "winner": "B",
+  "reasons": {
+    "A": "Petty button-mashing observation with a sharp desperation punch, but slightly less original than B.",
+    "B": "Fresh close-door-button placebo confession with a strong final agency kicker, 'I do what I want.'",
+    "C": "Relatable awkward-silence flip, but the punch is softer and less surprising than A or B."
+  },
+  "provider": "tokenrouter",
+  "model": "deepseek/deepseek-v4.1-flash-1017-free"
+}
